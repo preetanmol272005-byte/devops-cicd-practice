@@ -12,3 +12,9 @@ jobs:
 
       - name: Display message
         run: echo "My first CI pipeline is working!"
+      - name: Build Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: my-python-app:latest
