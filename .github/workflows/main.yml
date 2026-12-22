@@ -1,1 +1,14 @@
+name: First CI Pipeline
 
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display message
+        run: echo "My first CI pipeline is working!"
